@@ -1,0 +1,16 @@
+# Mengabaikan folder Virtual Environment
+venv/
+env/
+.env
+
+# Mengabaikan file cache bawaan Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Mengabaikan file sampah dari Jupyter Notebook
+.ipynb_checkpoints/
+
+# (Opsional) Mengabaikan dataset jika ukurannya terlalu besar (ratusan MB/GB)
+# *.csv
+# data.json
